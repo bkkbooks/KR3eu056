@@ -1,0 +1,146 @@
+canonical_identifier: bkk:krp/KR3eu056/v1
+canonical_location: https://kanripo.org/bkk/KR3eu056/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 中國兒科醫鑑
+  identifiers:
+    krp: KR3eu056
+  tags:
+    kr-categories: KR3eu
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eu056.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3eu056_000.yaml, hash: 'sha256:5fd49378ba0b76fbe1fc39c9370e414684d894a074063d199a794bda9035bb6b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eu056_000.markers.yaml, hash: 'sha256:056fbf9cfddf1ea3b70a11e475675928b8d3aef84c3c4d97d98ceb545d7de351'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eu056_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 1806
+  label: 第一章麻疹
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu056_jc_000-d3.h1s1
+    span:
+    - body
+    - 1806
+    - 2583
+  label: 第二章猩紅熱
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu056_jc_000-d4.h1s1
+    span:
+    - body
+    - 2583
+    - 3573
+  label: 第三章百日咳
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu056_jc_000-d5.h1s1
+    span:
+    - body
+    - 3573
+    - 4852
+  label: 第四章窒扶的里
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu056_jc_000-d6.h1s1
+    span:
+    - body
+    - 4852
+    - 5385
+  label: 第五章流行性耳下腺炎
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu056_jc_000-d7.h1s1
+    span:
+    - body
+    - 5385
+    - 6422
+  label: 第六章哈伊耨梅琴氏病
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu056_jc_000-d8.h1s1
+    span:
+    - body
+    - 6422
+    - 7877
+  label: 第七章小兒赤痢附疫痢
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu056_jc_000-d9.h1s1
+    span:
+    - body
+    - 7877
+    - 8985
+  label: 第八章佝僂病
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu056_jc_000-d10.h1s1
+    span:
+    - body
+    - 8985
+    - 9315
+  label: 第九章夜驚症附夜啼症
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu056_jc_000-d11.h1s1
+    span:
+    - body
+    - 9315
+    - 11238
+  label: 第十章腦膜炎
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu056_jc_000-d12.h1s1
+    span:
+    - body
+    - 11238
+    - 11470
+  label: 第十一章夜尿症
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu056_jc_000-d13.h1s1
+    span:
+    - body
+    - 11470
+    - 12314
+  label: 第十二章腺病附腺病質肺門淋巴腺結核
+  type: section
+  level: 1
+hash: sha256:f493a953f963b92183f358b16923fcb2cf3f5cfd4beab1ddddf2ab928e96dac4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
