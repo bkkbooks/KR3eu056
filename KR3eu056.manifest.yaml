@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eu056_000.yaml, hash: 'sha256:5fd49378ba0b76fbe1fc39c9370e414684d894a074063d199a794bda9035bb6b'}
+  - {seq: 0, filename: KR3eu056_000.yaml, hash: 'sha256:57e53a7c5558fc5d2caf63bc4ad2b995b109c8b2c85f2ed121f2f4506193ee40'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eu056_000.markers.yaml, hash: 'sha256:056fbf9cfddf1ea3b70a11e475675928b8d3aef84c3c4d97d98ceb545d7de351'}
+  - {seq: 0, role: markers, filename: assets/KR3eu056_000.markers.yaml, hash: 'sha256:357fe154ca89c00c36e7559f6cc328976b85d69df28a9145cc1910be25212f37'}
 table_of_contents:
 - ref:
     seq: 0
@@ -140,7 +140,4 @@ table_of_contents:
   label: 第十二章腺病附腺病質肺門淋巴腺結核
   type: section
   level: 1
-hash: sha256:f493a953f963b92183f358b16923fcb2cf3f5cfd4beab1ddddf2ab928e96dac4
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:7dc44f0deae39a734730dec05884627b973e8dfc25dfbc02031f4f787ae9cd0b
