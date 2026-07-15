@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eu056/v1
 canonical_location: https://kanripo.org/bkk/KR3eu056/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 中國兒科醫鑑
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eu056_000.yaml, hash: 'sha256:57e53a7c5558fc5d2caf63bc4ad2b995b109c8b2c85f2ed121f2f4506193ee40'}
+  - {seq: 0, filename: KR3eu056_000.yaml, hash: 'sha256:9539b8520c2eb8a7eaf8c27d01bd65206f38c261aaa35045430ee01e63a2dbe0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eu056_000.markers.yaml, hash: 'sha256:357fe154ca89c00c36e7559f6cc328976b85d69df28a9145cc1910be25212f37'}
+  - {seq: 0, role: markers, filename: assets/KR3eu056_000.markers.yaml, hash: 'sha256:d613ac58d6853dd5eb91671698ac1ba82138e56ecbdc42f8c07304aa9de4a316'}
 table_of_contents:
 - ref:
     seq: 0
@@ -140,4 +140,7 @@ table_of_contents:
   label: 第十二章腺病附腺病質肺門淋巴腺結核
   type: section
   level: 1
-hash: sha256:7dc44f0deae39a734730dec05884627b973e8dfc25dfbc02031f4f787ae9cd0b
+hash: sha256:30d974a6588571b52b60e99cc44d4dcacd4a7381dc258bccc2135668d50a9836
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
